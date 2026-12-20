@@ -1,7 +1,7 @@
 # Health-Data-Analysis-Dashboard
 A Power BI dashboard analysing patient health conditions, treatments, costs and outcomes.
 
-Contents
+Table Contents
 
 1. About This Project
 2. What the Data Shows
