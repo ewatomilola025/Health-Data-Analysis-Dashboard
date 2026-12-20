@@ -3,13 +3,20 @@
 ## Project Overview
 A Power BI dashboard analysing patient health conditions, treatments, costs and outcomes.
 
-## Table Contents
-1. About This Project
-2. What the Data Shows
-3. Dashboard Pages
-4. How I Built It
-5. Tools Used
-6. Contact
+## Table of Contents
+1.[About This Project](#about-this-project)
+
+2.[What the Data Shows](#what-the-data-shows)
+
+3.[Dashboard Pages](#dashboard-pages)
+
+4.[How I Built It](#how-i-built-it)
+
+5.[Tools Used](#tools-used)
+
+6.[Contact](#contact)
+
+
 
 ## About This Project
 This project is an interactive Power BI dashboard developed to analyse healthcare data and provide insights into patient health conditions, treatment distribution, treatment costs, and patient outcomes.
@@ -86,6 +93,16 @@ I completed this project through the following steps:
 - Github
 - Excel
 
+## Contact
+
+Akindunni Deborah
+Data Analyst
+
+* Email: akindunnideborah025@gmail.com
+* LinkedIn: https://www.linkedin.com/in/akindunni-deborah-a77a31421?utm_
+* GitHub: https://github.com/ewatomilola025/Health-Data-Analysis-Dashboard.git 
+ 
+	<img width="1136" height="642" alt="Capture 3" src="https://github.com/user-attachments/assets/20019ba5-aa9b-4c3e-a54d-9599865e7f3a" />
 
 
 
